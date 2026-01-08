@@ -1,0 +1,2 @@
+# thecozycornerbyarigo
+SEO Fundamentals
